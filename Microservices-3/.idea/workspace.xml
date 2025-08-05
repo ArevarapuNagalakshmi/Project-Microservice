@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="1d8019be-657b-4fe6-bad0-4f1dc5542ae6" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+        <option value="Interface" />
+      </list>
+    </option>
+  </component>
+  <component name="MavenImportPreferences">
+    <option name="generalSettings">
+      <MavenGeneralSettings>
+        <option name="mavenHomeTypeForPersistence" value="WRAPPER" />
+      </MavenGeneralSettings>
+    </option>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 4
+}</component>
+  <component name="ProjectId" id="2zs8B7VyfwJqEE0aNdS4BkpVVyR" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.ApiGateway1Application.executor": "Run",
+    "Application.CollegeDataApplication.executor": "Run",
+    "Application.CollegesApplication.executor": "Run",
+    "Application.SchoolDataApplication.executor": "Run",
+    "Application.ServiceRegistery1Application.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "E:/MicroServices/Microservices-5",
+    "project.structure.last.edited": "Modules",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.2"
+  }
+}]]></component>
+  <component name="RunManager" selected="Application.CollegeDataApplication">
+    <configuration name="ApiGateway1Application" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.ApiGateway1.ApiGateway1.ApiGateway1Application" />
+      <module name="ApiGateway1" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.ApiGateway1.ApiGateway1.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="CollegeDataApplication" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.CollegeData.CollegeData.CollegeDataApplication" />
+      <module name="CollegeData" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.CollegeData.CollegeData.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="SchoolDataApplication" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.SchoolData.SchoolData.SchoolDataApplication" />
+      <module name="SchoolData" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.SchoolData.SchoolData.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="ServiceRegistery1Application" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.ServiceRegistery1.ServiceRegistery1.ServiceRegistery1Application" />
+      <module name="ServiceRegistery1" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.ServiceRegistery1.ServiceRegistery1.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.CollegeDataApplication" />
+        <item itemvalue="Application.SchoolDataApplication" />
+        <item itemvalue="Application.ServiceRegistery1Application" />
+        <item itemvalue="Application.ApiGateway1Application" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="1d8019be-657b-4fe6-bad0-4f1dc5542ae6" name="Changes" comment="" />
+      <created>1752508282049</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1752508282049</updated>
+    </task>
+    <servers />
+  </component>
+</project>

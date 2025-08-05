@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/ApiGateWayDemo/ApiGateWayDemo.iml" filepath="$PROJECT_DIR$/ApiGateWayDemo/ApiGateWayDemo.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Coffee/Coffee.iml" filepath="$PROJECT_DIR$/Coffee/Coffee.iml" />
+      <module fileurl="file://$PROJECT_DIR$/ConfigServerDemo/ConfigServerDemo.iml" filepath="$PROJECT_DIR$/ConfigServerDemo/ConfigServerDemo.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/Microservices-6.iml" filepath="$PROJECT_DIR$/.idea/Microservices-6.iml" />
+      <module fileurl="file://$PROJECT_DIR$/ServiceRegistryDemo/ServiceRegistryDemo.iml" filepath="$PROJECT_DIR$/ServiceRegistryDemo/ServiceRegistryDemo.iml" />
+      <module fileurl="file://$PROJECT_DIR$/tea/tea.iml" filepath="$PROJECT_DIR$/tea/tea.iml" />
+    </modules>
+  </component>
+</project>
